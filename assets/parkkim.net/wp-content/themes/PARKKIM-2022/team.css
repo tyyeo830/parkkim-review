@@ -1,0 +1,168 @@
+.team-wrap {
+	transition: 0.4s ease;
+}
+
+.team {
+	margin-left: 25px;
+	margin-bottom: 100px;
+	text-transform: uppercase;
+}
+
+.team-title {
+	font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.principal-wrap {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.principal-wrap .principal {
+	flex: 0 0 40%;
+	padding: 20px 20px 0px 0px;
+}
+
+.principal .profile-wrap {
+	position: relative;
+	width: 100%;
+	height: 0;
+	overflow: hidden;
+	padding-bottom: 107%;
+	margin: 0;
+}
+
+.principal .profile-wrap .profile {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	filter: grayscale(100%);
+}
+
+.principal .title {
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	font-size: 24px;
+	font-weight: 600;
+	margin-top: 20px;
+	margin-bottom: 5px;
+}
+
+.principal h5 {
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	font-size: 20px;
+}
+
+.principal .read-more {
+	font-family: 'Oswald',sans-serif;
+	margin-top: 20px;
+	font-weight: 600;
+	letter-spacing: 1px;
+	cursor: pointer;
+}
+
+.principal .description {
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	font-weight: 400;
+	line-height:140%;
+	font-size:18px;
+	margin-top: 20px;
+	display: none;
+}
+
+.principal .description a:link {
+	border-bottom:1px solid white;
+}
+
+.team .member {
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	font-weight: 400;
+	font-size:18px;
+	width: 81.5%;
+	margin-top:35px;
+	border-top:1px solid white;
+	padding-top:30px;
+}
+
+.team .member ul {
+	display: flex;
+	flex-wrap: wrap;
+}
+.team .member li {
+	flex: 0 0 300px;
+	padding: 0px 10px 50px 0px;
+}
+
+.member li strong {
+	font-weight: 600;
+}
+
+.team .parkkim-desc {
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	font-weight: 400;
+	font-size:18px;
+	line-height:140%;
+	width: 81.5%;
+	margin-top:-20px;
+	border-top:1px solid white;
+	padding:25px 0 25px 0px;
+}
+
+.team .parkkim-desc a:link {
+	border-bottom:1px solid white;
+}
+
+
+/* TABLET LAYOUT 
+----------------------------------------------- */
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    
+
+
+} /* CLOSE TABLET LAYOUT */
+
+
+
+/* MOBILE LAYOUT (PORTRAIT/320PX) 
+----------------------------------------------- */
+
+@media only screen and (max-width: 767px) {
+	.team {
+		margin-right:25px;
+	}
+
+	.principal-wrap .principal {
+		flex:0 0 100%;
+	}
+
+	.team .member {
+		width:100%;
+	}
+
+	.team .member li {
+		flex: 0 0 300px;
+		padding: 0px 10px 30px 0px;
+	}
+
+	.team .parkkim-desc {
+		width:100%;
+		margin-top:0px;
+	}
+
+} /* CLOSE MOBILE LAYOUT */
+
+
+/* WIDE MOBILE LAYOUT (LANDSCAPE/480PX) 
+----------------------------------------------- */
+
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+    
+
+
+} /* CLOSE WIDE MOBILE LAYOUT */

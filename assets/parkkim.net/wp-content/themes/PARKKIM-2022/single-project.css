@@ -1,0 +1,204 @@
+.single-project-wrap {
+	transition: 0.4s ease;
+}
+
+.single-project-wrap .gallery ul.slick-slider {
+	touch-action: auto !important;
+}
+
+
+.gallery ul li.single-project {
+	position: relative;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background-repeat: no-repeat;
+  background-size: auto 100%;
+  /* background-size: cover; */
+  background-position: center;
+  height: calc(100vh);
+  background-color: #202020;
+}
+
+.arrow-bottom {
+	width:31px;
+	height:31px;
+	margin:0 auto;
+	margin-bottom:-3px;
+	animation-duration: 1s;
+	animation-name: slidedown;
+	background-size: 31px 31px;
+	background-image: url("img/arrow-bottom-2x.png") !important;
+	background-repeat: no-repeat !important;
+	background-position: left center !important;
+}
+
+@keyframes slidedown {
+	from {
+	  transform: translateY(-20px);
+	  animation-timing-function: ease;
+	  opacity: 0;
+	}
+  
+	to {
+		transform: translateY(0px);
+	  opacity: 1;
+	}
+  }
+
+.single-project-description {
+	text-transform: uppercase;
+	position: absolute;
+	right: 0;
+	left: 0;
+	bottom:0;
+	z-index: 998;
+	padding: 25px;
+	padding-bottom:10px;
+	margin: 0;
+	text-align: left;
+	background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.5));
+}
+
+.single-project-description .category {
+	font-size:12px;
+	font-weight: 700;
+}
+
+.single-project-description .category span {
+	margin-right:5px;
+}
+
+.single-project-description .title{
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	font-weight: 600;
+	line-height: 140%;
+	display: inline-block;
+	font-size: 24px;
+	margin-right: 10px;
+	color: white;
+}
+
+.single-project-description .subtitle{
+	font-weight: 400;
+}
+
+.single-project-description .slider-count {
+	display: inline-block;
+	position: absolute;
+	right: 25px;
+}
+
+.single-project-contents {
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	text-transform: uppercase;
+	font-size:18px;
+	font-weight: 400;
+	line-height:140%;
+	margin: 25px;
+	margin-bottom:0px;
+	column-count: 3;
+	column-gap: 20px;
+	column-fill: auto;
+}
+
+.single-project-contents a:link {
+	border-bottom:1px solid white;
+}
+
+.project-news {
+	padding:20px 25px 0 25px;
+}
+
+.project-news-label {
+	font-family: 'Oswald',sans-serif;
+	font-weight: 600;
+	letter-spacing: 1px;
+	border-bottom: 1px solid white;
+}
+
+.project-news a:hover {
+	border-bottom: 1px solid white;
+}
+
+.single-projects-list {
+	font-family: 'Oswald', sans-serif;
+	font-weight: 400;
+	line-height: 200%;
+	text-transform: uppercase;
+	margin: 25px;
+	margin-top:20px;
+	display: flex;
+	flex-wrap: wrap;
+	border-top: 1px solid white;
+	padding-top: 20px;
+}
+
+.single-projects-list .project-item { 
+	/* display: inline-block;  */
+	/* width:300px;  */
+	/* height:30px; */
+	flex: 0 1 265px;
+}
+
+.single-projects-list .project-item a,.single-projects-list .project-item a:link, .single-projects-list .project-item a:visited {
+	color: white;
+}
+
+.single-projects-list .project-item a:hover {
+	border-bottom: 1px solid white;
+}
+
+.showing-project {
+	border-bottom: 1px solid white;
+	font-weight: 700;
+}
+
+/* TABLET LAYOUT 
+----------------------------------------------- */
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    
+
+
+} /* CLOSE TABLET LAYOUT */
+
+
+
+/* MOBILE LAYOUT (PORTRAIT/320PX) 
+----------------------------------------------- */
+
+@media only screen and (max-width: 767px) {
+	.gallery ul li.single-project {
+	  background-size: 100% auto;
+	}
+	
+	.single-project-contents {
+		margin: 20px;
+		column-count: 1;
+		column-gap: 20px;
+		column-fill: auto;
+	}
+} /* CLOSE MOBILE LAYOUT */
+
+
+/* WIDE MOBILE LAYOUT (LANDSCAPE/480PX) 
+----------------------------------------------- */
+
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+	
+    
+
+
+} /* CLOSE WIDE MOBILE LAYOUT */
+
+
+/*  RETINA OVERRIDES 
+----------------------------------------------- */
+
+@media 
+only screen and (-webkit-min-device-pixel-ratio: 2),
+only screen and (min-device-pixel-ratio: 2) {
+    
+    
+} /* CLOSE RETINA MEDIA QUERY */

@@ -1,0 +1,98 @@
+.gallery {
+	margin: 0px;
+	padding: 0px;	
+}
+
+.gallery a, .gallery a:visited, .gallery a:active {
+	color: white;
+	text-decoration: none;
+}
+
+.gallery ul {
+	padding: 0;
+	margin: 0;
+	text-align: center;
+}
+
+.gallery ul li {
+	position: relative;
+	text-align: center;
+	margin: 0;
+	padding: 0;
+	background-repeat: no-repeat;
+	/* background-size: auto 100%; */
+	background-size: cover;
+	background-position: center;
+	height: calc(100vh);
+}
+
+.gallery ul li img {
+  margin: 0 auto;
+  visibility: hidden;
+}
+
+.gallery ul li .description {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 999;
+	padding: 40px 20px 25px 25px;
+	margin: 0;
+	text-align: left;
+	background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.5));
+}
+
+.gallery ul li .description a {
+	font-weight: 600;
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	font-size: 24px;
+	text-transform: uppercase;
+	margin-right: 10px;
+}
+
+span.subtitle {
+	font-weight: 400;
+}
+
+button.slider-link {
+	width: 80%;
+	position: absolute;
+	top:0px;
+	left: 10%;
+	bottom: 150px;
+	z-index: 1;
+	background: transparent;
+	color: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+button.slick-arrow {
+	width: 10%;
+	position: absolute;
+	top:150px;
+	bottom: 150px;
+	z-index: 1;
+	background: transparent;
+	color: transparent;
+	border: none;
+}
+
+button.slick-prev {
+	left: 10px !important;
+	background-size: 22px 36px;
+	background-image: url("img/arrow-l-2x.png") !important;
+	background-repeat: no-repeat !important;
+	background-position: left center !important;
+	cursor: url("img/arrow-l-1x.png"), auto;
+}
+
+button.slick-next {
+	right: 10px !important;
+	background-size: 22px 36px;
+	background-image: url("img/arrow-r-2x.png") !important;
+	background-repeat: no-repeat !important;
+	background-position: right center !important;
+	cursor: url("img/arrow-r-1x.png"), auto;
+}

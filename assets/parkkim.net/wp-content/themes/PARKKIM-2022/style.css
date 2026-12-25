@@ -1,0 +1,231 @@
+/*
+Theme Name: PARKKIM-2022
+Theme URI: http://sunshineunderground.kr/
+Description: PARKKIM Theme for WP
+Author: Sunshine Underground Co.,Ltd
+Author URI: http://sunshineunderground.kr/
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: parkkim
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+*/
+
+@import "font.css";
+@import "slick-slider.css";
+@import "home.css";
+@import "projects.css";
+@import "single-project.css";
+@import "team.css";
+@import "contact.css";
+
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,embed,figure,figcaption,footer,header,hgroup,menu,nav,output,ruby,section,summary,time,mark,audio,video{font-size:100%;font:inherit;padding:0;border:0;margin:0;vertical-align:baseline}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}table{border-collapse:collapse;border-spacing:0}article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}.sticky{}.bypostauthor{}.wp-caption{}.wp-caption-text{}.gallery-caption{}.alignright{}.alignleft{}.aligncenter{}
+
+div.CB { clear:both;}
+
+.clearfix {*zoom:1;}
+
+.clearfix:after {
+    content: ".";
+    display: block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+}
+
+.show-xs {display: none !important;}
+
+i {font-style:italic;}
+b {font-weight:700;}
+
+a, a:link, a:visited {
+	color: white;
+	text-decoration: none;
+}
+
+a:hover {
+	color: white;
+	text-decoration: none;
+}
+
+html,body {
+	font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-webkit-text-size-adjust: none;
+	text-rendering: auto;
+	font-size: 16px;
+	line-height: 160%;
+	color: white;
+	background-color: black;
+	overflow-x:hidden;
+	/* overflow-y: scroll; */
+	word-break: normal;
+	scroll-behavior: smooth;
+	margin:0 !important;
+	padding: 0;
+}
+
+/* gnb */
+nav {
+	position: fixed;
+	width: 250px;
+	top: 0;
+	left: -250px;
+	bottom: 0;
+	background-color: white;
+	transition: 0.4s ease;
+	color: black;
+	font-weight: 600;
+}
+
+nav .title {
+	font-size: 20px;
+	font-weight: 700;
+	margin-top: 12px;
+	margin-left: 15px;
+}
+
+#nav-symbol {
+	margin-right: 5px;
+	cursor: e-resize;
+}
+
+.w-resize {
+	cursor: w-resize !important;
+}
+
+#nav-symbol img {
+	height: 23px;
+}
+
+.floating-title {
+	font-size: 30px;
+	margin-left: 25px;
+	top: 20px;
+	position: fixed;
+	z-index: 9999;
+	transition: 0.4s ease;
+}
+
+.floating-title .title {
+	position: absolute;
+	top:-1px;
+	margin-left:10px;
+	line-height: 30px;
+	vertical-align: top;
+	font-family: 'Oswald', sans-serif;
+	font-weight: 700;
+	font-style: normal;
+}
+
+.title-bar {
+	width: 100%;
+	height: 80px;
+	position: fixed;
+	top: 0px;
+	z-index: 999;
+	background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0));
+	transition: 0.4s ease;
+	opacity:1;
+}
+
+.floating-title-bar {
+	width: 100%;
+	height: 72px;
+	position: fixed;
+	top: -72px;
+	z-index: 999;
+	backdrop-filter: blur(10px) brightness(0.3);
+	-webkit-backdrop-filter: blur(10px) brightness(0.3);
+	transition: 0.4s ease;
+}
+
+nav .gnb {
+	font-family: 'Oswald', sans-serif;
+	font-weight: 600;
+	margin-top: 15px;
+	margin-left: 8px;
+	line-height: 170%;
+	text-transform: uppercase;
+	letter-spacing:1px;
+}
+
+nav .copyright {
+	position: absolute;
+	bottom: 30px;
+	font-size: 12px;
+	margin-left: 12px;
+}
+
+nav .title a,nav .title a:link,nav .title a:active {
+	color: black;
+}
+
+nav .gnb a,nav .gnb a:visited,nav .gnb a:active {
+	color: black;
+	text-decoration: none;
+}
+
+.expand {
+	left: 0px;
+}
+
+.expand-margin {
+	margin-left: 250px !important;
+}
+
+.expand-margin-right {
+	margin-right:-250px !important;
+}
+
+.expand-floating-title {
+	margin-left: 270px !important;
+}
+
+#container {
+	transition: margin-left 0.4s ease;
+	margin: 0 0 0 0;
+	padding: 0;
+}
+
+/* TABLET LAYOUT 
+----------------------------------------------- */
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    
+
+
+} /* CLOSE TABLET LAYOUT */
+
+
+
+/* MOBILE LAYOUT (PORTRAIT/320PX) 
+----------------------------------------------- */
+
+@media only screen and (max-width: 767px) {
+	.show-xs {display: block !important;}
+	.hidden-xs {display: none !important;}
+
+} /* CLOSE MOBILE LAYOUT */
+
+
+/* WIDE MOBILE LAYOUT (LANDSCAPE/480PX) 
+----------------------------------------------- */
+
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+    
+
+
+} /* CLOSE WIDE MOBILE LAYOUT */
+
+
+/*  RETINA OVERRIDES 
+----------------------------------------------- */
+
+@media 
+only screen and (-webkit-min-device-pixel-ratio: 2),
+only screen and (min-device-pixel-ratio: 2) {
+    
+    
+} /* CLOSE RETINA MEDIA QUERY */

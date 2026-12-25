@@ -1,0 +1,80 @@
+.contact-wrap {
+    transition:0.4s ease;
+}
+
+.contact-contents {
+    font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+    font-size:18px;
+    line-height:140%;
+    margin-top: 85px;
+    margin-left: 25px;
+    margin-right:25px;
+    padding-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.contact-title {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 35px;
+}
+
+.contact-contents ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.contact-contents li {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.contact-contents li:nth-child(1) {
+    margin-right: 50px;
+    margin-bottom: 20px;
+}
+
+.contact-contents h2 {
+    font-family: 'Oswald', 'Noto Sans KR', sans-serif;
+    font-weight:600;
+    font-size:24px;
+    letter-spacing: 1px;
+    margin-bottom:10px;
+}
+
+.contact-contents a:hover {
+    border-bottom: 1px solid white;
+}
+
+/* TABLET LAYOUT 
+----------------------------------------------- */
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    
+
+
+} /* CLOSE TABLET LAYOUT */
+
+
+
+/* MOBILE LAYOUT (PORTRAIT/320PX) 
+----------------------------------------------- */
+
+@media only screen and (max-width: 767px) {
+    .contact-contents li {
+        display: block;
+        /* width:100%; */
+    }
+
+} /* CLOSE MOBILE LAYOUT */
+
+
+/* WIDE MOBILE LAYOUT (LANDSCAPE/480PX) 
+----------------------------------------------- */
+
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+    
+
+
+} /* CLOSE WIDE MOBILE LAYOUT */
